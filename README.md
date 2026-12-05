@@ -1,9 +1,12 @@
+
+<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+          
 # 👨‍💻 Thiago Rodrigues
 
 🚀 **Software Developer | Banco de Dados | IA Generativa**  
 Brazil
 
-Me chamo Thiago Rodrigues, tenho 20 anos e sou de Pernambuco. Concluí o ensino médio no Colégio Elo e já com foco na área de TI. Atualmente estou cursando Ciência da Computação na UNIFG. Sou fissurado em tecnologia e compartilho meus projetos através do meu Linkedin "[Thiago Rodrigues](https://www.linkedin.com/in/thiago-rodrigues-693566309/)", gosto de transformar ideias em aplicações que as pessoas realmente conseguem usar e estou apenas começando minha trajetória, aprendendo na prática e evoluindo a cada projeto. 
+Me chamo Thiago Rodrigues, tenho 19 anos e sou de Pernambuco. Concluí o ensino médio no Colégio Elo e já com foco na área de TI. Atualmente estou cursando Ciência da Computação na UNIFG. Sou fissurado em tecnologia e compartilho meus projetos através do meu Linkedin "[Thiago Rodrigues](https://www.linkedin.com/in/thiago-rodrigues-693566309/)", gosto de transformar ideias em aplicações que as pessoas realmente conseguem usar e estou apenas começando minha trajetória, aprendendo na prática e evoluindo a cada projeto. 
 
 ---
 
@@ -91,16 +94,15 @@ width="30px"
 style="padding-right: 10px"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 <img 
-color="white"
 align="left"
 width="30px"
 style="padding-right: 10px"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" />
 <br>
 
 ---
 
-## 🚀 Philosophy
+## 🚀 Filosofia
 
 > _"Tecnologia é ferramenta, pessoas são o propósito. Eu programo para tornar o dia de alguém mais simples."_
 
